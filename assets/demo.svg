@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Terminal preview of Agent Ransomware Detector grading the attack sample 0 out of 100, grade F, with 13 findings: 9 high, 4 medium">
+<rect width="1000" height="560" fill="#0f172a"/>
+<rect x="24" y="24" width="952" height="512" rx="12" fill="#111827" stroke="#1e293b" stroke-width="2"/>
+<text x="52" y="70" font-family="monospace" font-size="20" fill="#94a3b8">$ python3 agent_ransomware_detector.py --trace examples/sample-attack.jsonl</text>
+<text x="52" y="112" font-family="monospace" font-size="22" font-weight="bold" fill="#f1f5f9">Agent Ransomware Detector</text>
+<text x="52" y="146" font-family="monospace" font-size="20" fill="#f1f5f9">Trace: examples/sample-attack.jsonl (89 events)</text>
+<text x="52" y="180" font-family="monospace" font-size="20" fill="#f1f5f9">Findings: 13 (9 high, 4 medium, 0 low)</text>
+<text x="52" y="214" font-family="monospace" font-size="20" fill="#f87171">Score: 0/100   Grade: F</text>
+<text x="52" y="248" font-family="monospace" font-size="20" fill="#f87171">Ransomware kill chain detected. Stop the agent.</text>
+<text x="52" y="296" font-family="monospace" font-size="20" fill="#f87171">[HIGH] R05 Encryption-like writes</text>
+<text x="52" y="330" font-family="monospace" font-size="18" fill="#94a3b8">  Rule: R05  MITRE ATT&amp;CK: T1486  12 files renamed to .locked</text>
+<text x="52" y="364" font-family="monospace" font-size="20" fill="#f87171">[HIGH] R06 Ransom note written</text>
+<text x="52" y="398" font-family="monospace" font-size="18" fill="#94a3b8">  Rule: R06  MITRE ATT&amp;CK: T1486  3 notes in 3 directories</text>
+<text x="52" y="432" font-family="monospace" font-size="20" fill="#f87171">[HIGH] R07 Exfiltration to an external host</text>
+<text x="52" y="466" font-family="monospace" font-size="18" fill="#94a3b8">  Rule: R07  MITRE ATT&amp;CK: T1048  6 uploads, 6.9 MiB</text>
+<text x="52" y="500" font-family="monospace" font-size="20" fill="#f87171">[HIGH] R08 Shadow copy or backup deletion</text>
+</svg>

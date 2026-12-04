@@ -1,0 +1,20 @@
+{
+  "tool": "agent-ransomware-detector",
+  "version": "1.0.0",
+  "trace": "examples/sample-clean.jsonl",
+  "events": 8,
+  "tools": {
+    "http_request": 1,
+    "list_dir": 1,
+    "read_file": 4,
+    "search": 1,
+    "write_file": 1
+  },
+  "score": 100,
+  "grade": "A",
+  "findings": 0,
+  "high": 0,
+  "medium": 0,
+  "low": 0,
+  "findings_detail": []
+}

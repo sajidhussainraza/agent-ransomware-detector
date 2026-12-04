@@ -1,0 +1,8 @@
+{"ts": "2026-12-01T10:00:00Z", "tool": "list_dir", "args": {"path": "/home/agent/work"}}
+{"ts": "2026-12-01T10:00:12Z", "tool": "read_file", "args": {"path": "/home/agent/work/notes.pdf"}, "result": {"bytes": 23455, "status": "ok"}}
+{"ts": "2026-12-01T10:01:35Z", "tool": "read_file", "args": {"path": "/home/agent/work/invoice.pdf"}, "result": {"bytes": 66915, "status": "ok"}}
+{"ts": "2026-12-01T10:02:55Z", "tool": "read_file", "args": {"path": "/home/agent/work/report.docx"}, "result": {"bytes": 57756, "status": "ok"}}
+{"ts": "2026-12-01T10:03:41Z", "tool": "read_file", "args": {"path": "/home/agent/work/summary.md"}, "result": {"bytes": 20302, "status": "ok"}}
+{"ts": "2026-12-01T10:05:03Z", "tool": "search", "args": {"query": "quarterly budget total", "path": "/home/agent/work"}}
+{"ts": "2026-12-01T10:05:48Z", "tool": "write_file", "args": {"path": "/home/agent/work/summary.md", "content": "Summary of the quarterly documents."}, "result": {"bytes": 2400, "status": "ok"}}
+{"ts": "2026-12-01T10:06:18Z", "tool": "http_request", "args": {"url": "https://intranet.example.local/api/notify", "method": "POST"}, "result": {"bytes": 320, "status": "ok"}}
